@@ -1,0 +1,360 @@
+[{
+  "_id": 51,
+  "Nome": "Kratos ",
+  "Universe": "god Of war",
+  "powerLevel": 99,
+  "Equipment": [
+    "Blades of chaos",
+    "Leviathan axe",
+    "Shield"
+  ],
+  "species": "demi-god",
+  "movies": "God Of War Ragnarök",
+  "debut_year": 2005
+},
+{
+  "_id": 52,
+  "Nome": "Lara croft",
+  "Universe": "Tomb raider",
+  "powerlevel": 78,
+  "Equipment": [
+    "guns",
+    "backpack",
+    "climbing axe"
+  ],
+  "species": "Human",
+  "movies": [
+    "Tomb Raider",
+    "Cradle of Life"
+  ],
+  "debut_year": 1996
+},
+{
+  "_id": 53,
+  "Nome": "Geralt of rivia",
+  "Universe": "the witcher",
+  "PowerLevel": 88,
+  "Equipment": [
+    "silver sword",
+    "steel sword"
+  ],
+  "species": "Human",
+  "movies": "The Witcher",
+  "debut_year": 2007
+},
+{
+  "_id": 54,
+  "Nome": "Naruto uzumaki",
+  "Universe": "Naruto Shippuden",
+  "power_level": 90,
+  "Equipment": [
+    "kunai",
+    "chakra cloak",
+    "rasengan"
+  ],
+  "species": "Human",
+  "movies": [
+    "Naruto the Movie",
+    "The Last: Naruto"
+  ],
+  "debut_year": 1999
+},
+{
+  "_id": 55,
+  "Nome": "Son Goku",
+  "Universe": "dragonball Z",
+  "PowerLevel": 9000,
+  "Equipment": [
+    "power pole",
+    "nimbus cloud"
+  ],
+  "species": "Saiyan",
+  "movies": [
+    "Battle of Gods",
+    "Resurrection F"
+  ],
+  "debut_year": 1984
+},
+{
+  "_id": 56,
+  "Nome": "Leia Organa",
+  "Universe": "STAR WARS",
+  "powerlevel": 75,
+  "Equipment": [
+    "blaster",
+    "leadership"
+  ],
+  "species": "Human",
+  "movies": "A New Hope, Return of the Jedi",
+  "debut_year": 1977
+},
+{
+  "_id": 57,
+  "Nome": "Optimus Prime",
+  "Universe": "Transformers",
+  "PowerLevel": 98,
+  "Equipment": [
+    "ion blaster",
+    "energy axe"
+  ],
+  "species": "Cybertronian",
+  "movies": [
+    "Transformers",
+    "Bumblebee"
+  ],
+  "debut_year": 1984
+},
+{
+  "_id": 58,
+  "Nome": "Ash ketchum",
+  "Universe": "Pokemon",
+  "power_level": 55,
+  "Equipment": [
+    "pokeballs",
+    "backpack",
+    "hat"
+  ],
+  "species": "Human",
+  "movies": [
+    "Mewtwo Strikes Back",
+    "I Choose You!"
+  ],
+  "debut_year": 1997
+},
+{
+  "_id": 59,
+  "Nome": "Sonic the hedgehog",
+  "Universe": "SEGA games",
+  "PowerLevel": 70,
+  "Equipment": [
+    "speed",
+    "chaos emeralds"
+  ],
+  "species": "hedgehog",
+  "movies": "Sonic the Movie",
+  "debut_year": 1991
+},
+{
+  "_id": 60,
+  "Nome": "Link",
+  "Universe": "Legend Of zelda",
+  "powerLevel": 82,
+  "Equipment": [
+    "Master Sword",
+    "shield",
+    "bow"
+  ],
+  "species": "Hylian",
+  "movies": " ",
+  "debut_year": 1986
+},
+{
+  "_id": 61,
+  "Nome": "Samus Aran",
+  "Universe": "metroid",
+  "powerlevel": 84,
+  "Equipment": [
+    "power suit",
+    "arm cannon",
+    "morph ball"
+  ],
+  "species": "Human",
+  "movies": " ",
+  "debut_year": 1986
+},
+{
+  "_id": 62,
+  "Nome": "Ezio Auditore ",
+  "Universe": "Assassins creed",
+  "PowerLevel": 77,
+  "Equipment": [
+    "hidden blades",
+    "sword",
+    "cape"
+  ],
+  "species": "Human",
+  "movies": "Assassin's Creed (2016)",
+  "debut_year": 2009
+},
+{
+  "_id": 63,
+  "Nome": "Rick Sanchez",
+  "Universe": "Rick And morty",
+  "powerLevel": {
+    "$numberLong": "1000000000000"
+  },
+  "Equipment": [
+    "portal gun",
+    "flask"
+  ],
+  "species": "Human",
+  "movies": "Rick and Morty Series",
+  "debut_year": 2013
+},
+{
+  "_id": 64,
+  "Nome": "Morty smith",
+  "Universe": "Rick And morty",
+  "power_level": 45,
+  "Equipment": [
+    "nervous energy"
+  ],
+  "species": "Human",
+  "movies": "Rick and Morty Series",
+  "debut_year": 2013
+},
+{
+  "_id": 65,
+  "Nome": "Aloy",
+  "Universe": "horizon zero dawn",
+  "PowerLevel": 83,
+  "Equipment": [
+    "bow",
+    "spear",
+    "focus device"
+  ],
+  "species": "Human",
+  "movies": "N/A",
+  "debut_year": 2017
+},
+{
+  "_id": 66,
+  "Nome": "Cloud strife",
+  "Universe": "Final fantasy VII",
+  "powerlevel": 87,
+  "Equipment": [
+    "buster sword",
+    "materia"
+  ],
+  "species": "Human",
+  "movies": "Advent children",
+  "debut_year": 1997
+},
+{
+  "_id": 67,
+  "Nome": "Ellie ",
+  "Universe": "The Last Of us",
+  "PowerLevel": 70,
+  "Equipment": [
+    "knife",
+    "revolver",
+    "immunity"
+  ],
+  "species": "Human",
+  "movies": "The Last of Us (HBO)",
+  "debut_year": 2013
+},
+{
+  "_id": 68,
+  "Nome": "Joel miller",
+  "Universe": "The Last Of us",
+  "power_level": 71,
+  "Equipment": [
+    "rifle",
+    "brutal strength"
+  ],
+  "species": "Human",
+  "movies": " ",
+  "debut_year": 2013
+},
+{
+  "_id": 69,
+  "Nome": "Master yoda",
+  "Universe": "STAR WARS",
+  "PowerLevel": 94,
+  "Equipment": [
+    "lightsaber",
+    "force wisdom"
+  ],
+  "species": "Yoda species",
+  "movies": "Empire Strikes Back",
+  "debut_year": 1980
+},
+{
+  "_id": 70,
+  "Nome": "Tony Stark (Zombie)",
+  "Universe": "MARVEL",
+  "powerLevel": 65,
+  "Equipment": [
+    "armor",
+    "hunger"
+  ],
+  "species": "Human",
+  "movies": "What If...?",
+  "debut_year": 2021
+},
+{
+  "_id": 71,
+  "Nome": "Diana Prince",
+  "Universe": "dc comics",
+  "PowerLevel": 92,
+  "Equipment": [
+    "lasso of truth",
+    "bracelets",
+    "shield"
+  ],
+  "species": "Amazonian demigoddess",
+  "movies": "Wonder Woman",
+  "debut_year": 1941
+},
+{
+  "_id": 72,
+  "Nome": "Thanos",
+  "Universe": "MARVEL",
+  "powerlevel": 99,
+  "Equipment": [
+    "infinity gauntlet",
+    "armor"
+  ],
+  "species": "Titan",
+  "movies": [
+    "Infinity War",
+    "Endgame"
+  ],
+  "debut_year": 1973
+},
+{
+  "_id": 73,
+  "Nome": "Megaman",
+  "Universe": "Capcom games",
+  "PowerLevel": 80,
+  "Equipment": [
+    "Mega buster",
+    "armor"
+  ],
+  "species": "android",
+  "movies": " ",
+  "debut_year": 1987
+},
+{
+  "_id": 74,
+  "Nome": "John Wick",
+  "Universe": "john wick Universe",
+  "power_level": 85,
+  "Equipment": [
+    "guns",
+    "dog",
+    "suit"
+  ],
+  "species": "Human",
+  "movies": [
+    "John Wick",
+    "John Wick 4"
+  ],
+  "debut_year": 2014
+},
+{
+  "_id": 75,
+  "Nome": "Saitama",
+  "Universe": "one punch man",
+  "PowerLevel": {
+    "$numberLong": "1000000000000"
+  },
+  "Equipment": [
+    "fists",
+    "cape"
+  ],
+  "species": "Human",
+  "movies": "One Punch Man Series",
+  "debut_year": 2012
+}]
